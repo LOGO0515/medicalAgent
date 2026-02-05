@@ -1,0 +1,29 @@
+前端项目启动说明
+================
+
+重要提示：必须在 frontend 目录下运行 npm 命令！
+
+正确的启动步骤：
+----------------
+
+1. 打开 PowerShell 或命令提示符
+
+2. 切换到 frontend 目录：
+   cd "E:\毕业设计\毕业论文\master\frontend"
+
+3. 安装依赖（首次运行或更新依赖时）：
+   npm install
+
+4. 启动开发服务器：
+   npm run dev
+
+5. 浏览器访问：
+   http://localhost:8080
+
+常见错误：
+---------
+❌ 错误：在 master 目录下运行 npm install 或 npm run dev
+✅ 正确：必须在 frontend 目录下运行
+
+如果遇到路径问题，可以使用完整路径：
+cd "E:\毕业设计\毕业论文\master\frontend"

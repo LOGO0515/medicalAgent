@@ -1,0 +1,49 @@
+# 核心依赖
+# 注意：langchain 和 langchain-core 版本需要严格匹配
+# langchain 0.3.27 需要 langchain-core 0.3.x (不能是 1.x)
+langchain>=0.3.0,<0.4.0
+langchain-core>=0.3.0,<1.0.0  # 必须 < 1.0.0，与 langchain 0.3.x 兼容
+langchain-community>=0.0.20
+langchain-huggingface>=0.0.1
+langchain-openai>=0.0.5
+
+# 向量数据库 (Milvus)
+pymilvus>=2.3.0
+langchain-milvus>=0.1.0
+# faiss-cpu>=1.7.4  # 如果使用GPU，改为 faiss-gpu (可选，用于其他场景)
+
+# 嵌入模型
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+torch>=2.0.0
+
+# 数据库
+mysql-connector-python>=8.0.0
+neo4j>=5.0.0
+
+# Web框架
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# MCP相关
+mcp>=0.9.0  # Model Context Protocol SDK，fastmcp的依赖
+fastmcp>=0.1.0
+
+# 工具库
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+redis>=5.0.0
+pandas>=2.0.0
+
+# 数据处理
+datasets>=2.14.0
+huggingface-hub>=0.17.0
+
+# 其他工具
+numpy>=1.24.0
+tqdm>=4.65.0
+beautifulsoup4>=4.12.0
+requests>=2.28.0
+
+# 报告图片识别（DeepSeek 不支持识图时用 Gemini 先识图再交给主模型）
+google-genai>=1.0.0
